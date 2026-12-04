@@ -805,3 +805,13 @@ Based on:
 - [csharp v0.22.3] .
 ### Releases
 - [NuGet v0.22.3] https://www.nuget.org/packages/LukeHagar.PlexAPI.SDK/0.22.3 - .
+
+## 2026-12-04 18:32:55
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.4 (2.969.7) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v0.22.4] .
+### Releases
+- [NuGet v0.22.4] https://www.nuget.org/packages/LukeHagar.PlexAPI.SDK/0.22.4 - .

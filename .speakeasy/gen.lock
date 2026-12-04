@@ -1,26 +1,26 @@
 lockVersion: 2.0.0
 id: 5a8dbcbc-e0ee-41f0-9d84-b8b50567d1e9
 management:
-  docChecksum: 4b535643b6ff4e822193d73d0ffc5003
+  docChecksum: 881f483ffd4186591d4cfe1fb4b9c406
   docVersion: 1.1.1
-  speakeasyVersion: 1.802.0
-  generationVersion: 2.948.4
-  releaseVersion: 0.22.3
-  configChecksum: fd40b3cdc1c9672a3e5d8052d0f5adfe
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.22.4
+  configChecksum: ebc504fb32353d56a2195cfb0b02014d
   repoURL: https://github.com/LukasParke/plexcsharp.git
   repoSubDirectory: .
   installationURL: https://github.com/LukasParke/plexcsharp
   published: true
 persistentEdits:
-  generation_id: f56ed8e6-8af5-4f11-a683-a25d915d9bc3
-  pristine_commit_hash: c3b4f545c6d35f881cf0e575722d1004c4ef8734
-  pristine_tree_hash: 7518c07400de0652e0be15eb555236e518fc6d88
+  generation_id: e8a74cf7-5466-46a5-b4fb-d489295831d9
+  pristine_commit_hash: 1ca6da990281ec4ef45e14e41f56d4a714749b05
+  pristine_tree_hash: 2aac3b16dbd18f9630b5199e01829d5735c8a6a7
 features:
   csharp:
     additionalDependencies: 0.1.0
-    additionalProperties: 0.0.2
+    additionalProperties: 0.0.3
     constsAndDefaults: 0.0.3
-    core: 3.15.29
+    core: 3.15.33
     deprecations: 2.81.2
     enums: 2.83.2
     errors: 1.1.0
@@ -37,11 +37,11 @@ features:
     methodServerURLs: 2.82.2
     nameOverrides: 2.81.4
     nullables: 0.1.1
-    openEnums: 0.2.0
+    openEnums: 0.2.1
     responseFormat: 0.0.4
     retries: 0.0.4
     sdkHooks: 0.3.0
-    unions: 1.2.3
+    unions: 1.2.5
 trackedFiles:
   .gitattributes:
     id: 24139dae6567
@@ -129,8 +129,8 @@ trackedFiles:
     pristine_git_object: 42cf240181a6cdb287133235bef984c277ecbca9
   LukeHagar/PlexAPI/SDK/LukeHagar.PlexAPI.SDK.csproj:
     id: b9d7ab196850
-    last_write_checksum: sha1:d4a4a20404343f9bb24f7fda619def0a7d468371
-    pristine_git_object: 47ffafc91b44e8ae08b11d27f2279398bb98beaf
+    last_write_checksum: sha1:90907a8d333e2d07605798cefd0bbbf7a5ee01e6
+    pristine_git_object: be5d37bb9aeac5c8f4e9e7b85d362e153e5ffd9a
   LukeHagar/PlexAPI/SDK/Models/Components/Accepts.cs:
     id: 36fdb3e856de
     last_write_checksum: sha1:b4ccd06edc9336d6aad39940360529ac49179a39
@@ -437,8 +437,8 @@ trackedFiles:
     pristine_git_object: fd1db7599d7639b1b5cbdf87f4751dfc46946673
   LukeHagar/PlexAPI/SDK/Models/Components/Items.cs:
     id: d23761c2d463
-    last_write_checksum: sha1:8c3bebe7d915879d5386f902ad4399ac6662dbaa
-    pristine_git_object: ed2f418ab71327ce333e16bf0b694e7570b757d5
+    last_write_checksum: sha1:5d71871a9b308cb6ca490fb2af979e1809b16fd7
+    pristine_git_object: e67e7ec5cee560f422b0ec36daaf469ebf324698
   LukeHagar/PlexAPI/SDK/Models/Components/ItemsGuids.cs:
     id: b4e12ba3f7a5
     last_write_checksum: sha1:cb09cee15883eaf1ac618ab2a160075024d0d174
@@ -459,6 +459,14 @@ trackedFiles:
     id: 601e9f496fba
     last_write_checksum: sha1:0a24648d526714b101984e8f6cd9591d19d680c6
     pristine_git_object: 7e4740521b06db18ff0d149d4698481b7a046297
+  LukeHagar/PlexAPI/SDK/Models/Components/ItemsUseOriginalTitle.cs:
+    id: 3fc17f9fac0b
+    last_write_checksum: sha1:4881fed5fa32ceafc4fa8a7cddb2a7bcca83b7fd
+    pristine_git_object: 0b99d0487157c214c1815d29c5a3a89ed43b8454
+  LukeHagar/PlexAPI/SDK/Models/Components/ItemsUseOriginalTitle2.cs:
+    id: 58f17256642d
+    last_write_checksum: sha1:46a56c47191740f4cf873f110b52e1383f4b5b8e
+    pristine_git_object: 045156271fdf89d291936b5179c8115947b2416f
   LukeHagar/PlexAPI/SDK/Models/Components/JWKRegistrationRequest.cs:
     id: 344edf0f2c05
     last_write_checksum: sha1:94fc2b21a1d8aacb3c42e80a5074fb6039372108
@@ -597,8 +605,8 @@ trackedFiles:
     pristine_git_object: 8d7facebbe914462e750c553cc52b4a0853f53d3
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithDecisionMetadata.cs:
     id: 3934d923ee0f
-    last_write_checksum: sha1:4a95b0c01f6c8e1291b3973938b2f59329f046ec
-    pristine_git_object: 850320031eda0d2c551ca31ce5a80f65347bf469
+    last_write_checksum: sha1:763d47a55d102391a918bf3b4a9881548e1bfd13
+    pristine_git_object: 7926d89419fd51c4603550a42f8f17f1aafdc7ad
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithDecisionOptimizedForStreaming.cs:
     id: bfaacd988c01
     last_write_checksum: sha1:66bcecf7003c69183629e1dcdc2136feb6ced92d
@@ -659,6 +667,14 @@ trackedFiles:
     id: 3bfbbe200c25
     last_write_checksum: sha1:9a76de9de5cb42abd150bb412f031258b6119a2d
     pristine_git_object: 4756f0dc06c327eac30be5529d474113770c75f1
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithDecisionUseOriginalTitle.cs:
+    id: 88b0193c9ce2
+    last_write_checksum: sha1:4d2ac35562aa6be952d784eb22862c9cf8801158
+    pristine_git_object: 3bf9a63a4c8266225d63115d8674fc522c1649ea
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithDecisionUseOriginalTitle2.cs:
+    id: 20c4c79f79ba
+    last_write_checksum: sha1:f527dcf63041c03cbceb28b4cd583c9b3a2a414e
+    pristine_git_object: c022e1c524e25f28435bfcecb9a0fa9c9420f1d6
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithDevice.cs:
     id: d700a08d8fff
     last_write_checksum: sha1:c8b68a2a593ca7b0d3c085fa5a04b2ef4294cc96
@@ -743,6 +759,14 @@ trackedFiles:
     id: ac6f8e54450f
     last_write_checksum: sha1:ba5cb54e8b008026ccc487eaa0e6e68dce761de2
     pristine_git_object: 2544900629362f58af0deac3a9a54a6656cf377b
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithNestedMetadataUseOriginalTitle.cs:
+    id: 40100c291da2
+    last_write_checksum: sha1:5ebb2b4e314711143ed62c14d32305cdb66d63ba
+    pristine_git_object: c7e06cf64211861799bdf4897d88279c0ff4a2bd
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithNestedMetadataUseOriginalTitle2.cs:
+    id: 39583f150048
+    last_write_checksum: sha1:a6f55739e6a92cf4406d4c34b032e7a086b8ede9
+    pristine_git_object: ad372c7f337903a942cdd70fe78d5da95f56720f
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithPlayQueue.cs:
     id: 45c7f473ecd5
     last_write_checksum: sha1:e59b0d20e1498071245bd8f9ee49bad512d60a48
@@ -761,8 +785,8 @@ trackedFiles:
     pristine_git_object: cc89f085b9d933b8c799dcdb84a99555effd650e
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithPlaylistMetadataMetadata.cs:
     id: 22683e69146e
-    last_write_checksum: sha1:5a0b79786084d7280a0afac76844bd2ae982eda8
-    pristine_git_object: b36917cc016fb8a0b8e66e5c1228840379e14699
+    last_write_checksum: sha1:1c0c298fdd29c3f7a928e1d7f001dfbf49cef278
+    pristine_git_object: 18820cf54b48591da0a5930d64b038722f0a8c17
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithPlaylistMetadataSkipChildren.cs:
     id: ce2d0f24b112
     last_write_checksum: sha1:cc87aa73459b6f33ba63b6e17f23ea33698c3d3a
@@ -779,6 +803,14 @@ trackedFiles:
     id: 782786ec242d
     last_write_checksum: sha1:b327db41efd0d368804632fd91f53655b221596d
     pristine_git_object: 0180fd99f64d7c0fc4429aa3ff3359f66530f11a
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithPlaylistMetadataUseOriginalTitle.cs:
+    id: 51ad3cb4bf71
+    last_write_checksum: sha1:b6018dfb5f2432eb0c7d481c03e8618abfdaa6ba
+    pristine_git_object: 41921c99dbc3ae20f36cb59799812d29bf31c9c2
+  LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithPlaylistMetadataUseOriginalTitle2.cs:
+    id: ff4a821a90ad
+    last_write_checksum: sha1:690b85ef14bb7135d53a9d0defeb898cc840e5d2
+    pristine_git_object: 664ebdd1e28922a3fd94c0f70a81fa4c5d4d87b6
   LukeHagar/PlexAPI/SDK/Models/Components/MediaContainerWithSettings.cs:
     id: 2c909df34d2d
     last_write_checksum: sha1:22b55b5b4319e6a0123684fb487b28a01b49f185
@@ -853,12 +885,12 @@ trackedFiles:
     pristine_git_object: 343b3d2316dcb9bfda5df8abebc03f745c344abc
   LukeHagar/PlexAPI/SDK/Models/Components/Metadata.cs:
     id: c922e991bc54
-    last_write_checksum: sha1:b48613166fc37bf2ca0404b8a9f99ffc5b82d074
-    pristine_git_object: 6cf2c855e9f476d90736b55b727dccc1db22e510
+    last_write_checksum: sha1:13a10de78501e875f828b608a1dfe002cbb050d7
+    pristine_git_object: 523529f808339c69b1b64ba7b7859bb1c7d13f21
   LukeHagar/PlexAPI/SDK/Models/Components/MetadataItem.cs:
     id: b4140e7a76a2
-    last_write_checksum: sha1:823768672ccbefece613df2b5838ad1ff12b071b
-    pristine_git_object: 80f4bc76744f846ea7f21bb8985f40d187ed384d
+    last_write_checksum: sha1:a1dd98a8918d4bc8a4a73fae4052e4b43e2bdc7b
+    pristine_git_object: b1bec557e183e97c83097e1a9c3364f7580c2995
   LukeHagar/PlexAPI/SDK/Models/Components/NotificationContainer.cs:
     id: 9536db6fd536
     last_write_checksum: sha1:6525ffbcdc46139fe9efe09173ac1aef7651034c
@@ -1147,6 +1179,14 @@ trackedFiles:
     id: 661a046c2c7d
     last_write_checksum: sha1:b1ce80818cbba24c0c197da7239b79046c4f7291
     pristine_git_object: e9f22607fc0303a245d3de2db14c67f9d4a65799
+  LukeHagar/PlexAPI/SDK/Models/Components/UseOriginalTitle.cs:
+    id: 968338d9f976
+    last_write_checksum: sha1:405c44c97b5d554263247d0907d6977648b89637
+    pristine_git_object: 7d1d1b8532c5d83b2cbf10f8584b3594d12778ec
+  LukeHagar/PlexAPI/SDK/Models/Components/UseOriginalTitle2.cs:
+    id: e6fd589a454a
+    last_write_checksum: sha1:08fef920b7f0003fec03e9a80559bd267945bb4d
+    pristine_git_object: 07ba2e835a7b1f9689905f0996c36f36d8941aad
   LukeHagar/PlexAPI/SDK/Models/Components/User.cs:
     id: 9cca5f914cf1
     last_write_checksum: sha1:bcb877aa14fce7f4d1ec70bec63c32928caa6b9e
@@ -3021,8 +3061,8 @@ trackedFiles:
     pristine_git_object: 98c548a0b77e0cfdb81fa24ba0dc05d8cf09e10d
   LukeHagar/PlexAPI/SDK/Models/Requests/GetPlaylistGeneratorItemsMetadata.cs:
     id: 7b27c9547bd0
-    last_write_checksum: sha1:ed6326a3b06467d094ab0f8c2dfbc8771bf1cab4
-    pristine_git_object: ba117e68eebfd34257e8dc2a08426cd27413e6f7
+    last_write_checksum: sha1:3bb0aad9880db6214b96d8f419481c2f0784b157
+    pristine_git_object: 34ef760f7d7df1014d3e619e7b7b2cefbeee9045
   LukeHagar/PlexAPI/SDK/Models/Requests/GetPlaylistGeneratorItemsRequest.cs:
     id: 76f10997c796
     last_write_checksum: sha1:ec8247ff0061bd6babcb3b2f43fbd0240c15717c
@@ -3051,6 +3091,14 @@ trackedFiles:
     id: 146ff865b52a
     last_write_checksum: sha1:13736dbfc568bd28a80075df07907b52211fca49
     pristine_git_object: bdc5f25a89ba24147a8cc9a9e2f4568de1baf514
+  LukeHagar/PlexAPI/SDK/Models/Requests/GetPlaylistGeneratorItemsUseOriginalTitle.cs:
+    id: 3bb80907b5bb
+    last_write_checksum: sha1:1f6bfb3205afa8aa29dd8dc148cc1b8afa4beff8
+    pristine_git_object: 5732482f9ac05fef9fcdd7aeb31e76aaa0b6a0bb
+  LukeHagar/PlexAPI/SDK/Models/Requests/GetPlaylistGeneratorItemsUseOriginalTitle2.cs:
+    id: 70043e3fac76
+    last_write_checksum: sha1:3a4a481c4427049fe7a3e1ee10fd8e2267138422
+    pristine_git_object: 04f1d0db99d64bd6d524f0c147ee0af7629d929f
   LukeHagar/PlexAPI/SDK/Models/Requests/GetPlaylistGeneratorLocation.cs:
     id: 180e1549fad1
     last_write_checksum: sha1:72da8371e4e376a9c19624fd3fb1b7dc3fbbfcbd
@@ -4041,8 +4089,8 @@ trackedFiles:
     pristine_git_object: 8afc94f32f835c6d6191e60fafe105439bfbfa02
   LukeHagar/PlexAPI/SDK/Models/Requests/Metadata.cs:
     id: c9985469f150
-    last_write_checksum: sha1:346bfd99852bef66ad327706c670375115f012b6
-    pristine_git_object: d61aa2c3462fe5b5c03a3efef06326134a28a9da
+    last_write_checksum: sha1:da187ec20dc9fd0909391ecf0733ac4d3882f29b
+    pristine_git_object: 54676eb7363487cafda29294014d4dcca8a18696
   LukeHagar/PlexAPI/SDK/Models/Requests/ModifyDeviceMediaContainer.cs:
     id: bcfc61149159
     last_write_checksum: sha1:35bc5f4b39b0d3ba87bf1108aab8a662489b2b8a
@@ -5179,6 +5227,14 @@ trackedFiles:
     id: 45b5a635aefa
     last_write_checksum: sha1:83fdb502f003017f49e3d5ff41d34c498bb3020d
     pristine_git_object: dc773787a3d29f6d13b59b9ba1763d2f0d0c38fb
+  LukeHagar/PlexAPI/SDK/Models/Requests/UseOriginalTitle.cs:
+    id: c7276aa005e6
+    last_write_checksum: sha1:7b26730106b77779c51fcffd04ff862b4a4a9e34
+    pristine_git_object: 4aa60bb19391af58372f84e8bc94d281ad0c58df
+  LukeHagar/PlexAPI/SDK/Models/Requests/UseOriginalTitle2.cs:
+    id: 9933ddf5385e
+    last_write_checksum: sha1:f3d22b9e3d6524bdfaf2d8d5014fbd40280785da
+    pristine_git_object: e163cb7bcb0aff552b858ba654e5e66f85ad66ef
   LukeHagar/PlexAPI/SDK/Models/Requests/User.cs:
     id: 37f1587e3904
     last_write_checksum: sha1:838ca64135bb9604a32a193007540419b66424ef
@@ -5245,8 +5301,8 @@ trackedFiles:
     pristine_git_object: 7cbbc99bff28d4961eaf467e988b8de7ca94ca3e
   LukeHagar/PlexAPI/SDK/SDKConfig.cs:
     id: d6b3b7c181ac
-    last_write_checksum: sha1:a3565b6c3b2c2fa8684552e0fc99182d42c4479d
-    pristine_git_object: 9c5f448557649fbb69c2398a6cdae394dd1f421e
+    last_write_checksum: sha1:648d9cbd8493da39adf00a3f0faef92f6eee51e3
+    pristine_git_object: bfc6aeef682f949c3c85699ba36acc85ef01e250
   LukeHagar/PlexAPI/SDK/Search.cs:
     id: 25ce7c8f381d
     last_write_checksum: sha1:ae5e3242d0f933bfb263fc07ce8da82d166e6d1a
@@ -5281,16 +5337,16 @@ trackedFiles:
     pristine_git_object: 182b14f90437aca14a845a6c876cc7f1dfe87205
   LukeHagar/PlexAPI/SDK/Utils/AnyDeserializer.cs:
     id: a9aaed1edda0
-    last_write_checksum: sha1:a96fe64462e76562f18bfeb1206a98387661dcfd
-    pristine_git_object: c4df349d78960877dbf24037cdd6ef4ea3415a62
+    last_write_checksum: sha1:4335322c1744ec53d2cecb910633023584554bf3
+    pristine_git_object: a0b5b6e54b9b81765408ddca358bcf4bf0760be3
   LukeHagar/PlexAPI/SDK/Utils/BigIntStrConverter.cs:
     id: 0f131f130ddf
     last_write_checksum: sha1:0253fb01c1a2eaa6b03d0c2f380cf0bce53e64a0
     pristine_git_object: 73b6315f92d940466ba5f9dd91b23beca1d7c112
   LukeHagar/PlexAPI/SDK/Utils/Constants.cs:
     id: 3b8df0868897
-    last_write_checksum: sha1:fbf34d88b70e53c9b6f041a62b0cdefdf62f72f2
-    pristine_git_object: b712bbf67ca2e5cdcbca6c8d0da2631fe2c8e501
+    last_write_checksum: sha1:5111269bcebb6abd0f8151066cfee394ac2c0b5a
+    pristine_git_object: f63da9f4c3f9eb874336f8538a51cc93eac124a8
   LukeHagar/PlexAPI/SDK/Utils/DecimalStrConverter.cs:
     id: 0ed03fb709c5
     last_write_checksum: sha1:639243d1bf5bc48d1a90caeedb3b491b507b2043
@@ -5321,8 +5377,8 @@ trackedFiles:
     pristine_git_object: 04700396c55679a77faedff28afd01fedb4885bd
   LukeHagar/PlexAPI/SDK/Utils/RequestBodySerializer.cs:
     id: 91c8315e6ee1
-    last_write_checksum: sha1:e58ee77845c07bc41f9c6f84061286fcadb61e1d
-    pristine_git_object: defe93ab4983bb171f0c20272cb86f5a426214e7
+    last_write_checksum: sha1:6501ea94bcfa32cec5fc5b02de368e33023a04d1
+    pristine_git_object: a6538802cabe596ae2da455d9cf8cdd2609670fd
   LukeHagar/PlexAPI/SDK/Utils/ResponseBodyDeserializer.cs:
     id: bae26c6f2414
     last_write_checksum: sha1:935680a8e3c698069d52519d8e41c40f7e300b99
@@ -5357,8 +5413,8 @@ trackedFiles:
     pristine_git_object: 6b82e93a937c18594817c2b7c45852cea988c604
   LukeHagar/PlexAPI/SDK/Utils/Utilities.cs:
     id: eacc75db1593
-    last_write_checksum: sha1:c30ed7ab8efc2d7a875061235de9a0d073aaed9b
-    pristine_git_object: d62ca2da14567cee2520dc0010aa06e3a78b8afa
+    last_write_checksum: sha1:93e40a58c091e95cb59404902196dd7d50ed6e47
+    pristine_git_object: f3d26ca3c29e484d1d327a5aa45d34f323581300
   NUGET.md:
     id: f4c8a442a6e5
     last_write_checksum: sha1:88441095713072c8d932da3e193fdf8563c30b78
@@ -5673,8 +5729,8 @@ trackedFiles:
     pristine_git_object: 3efb777341db93def8d08e2b2412352f9b080c48
   docs/Models/Components/Items.md:
     id: f0ab0d1459e3
-    last_write_checksum: sha1:ecc50f0505428a0eb22b1a3ab446f76003acb80b
-    pristine_git_object: e9baeb301ff603d422a7d9a21399f1b9f1a563cb
+    last_write_checksum: sha1:a9137ca9479cd4c5138955c88a9bb44dac82c35c
+    pristine_git_object: e74c396be9ed368468792c0b27549d30db0a059b
   docs/Models/Components/ItemsGuids.md:
     id: c70567a2dacb
     last_write_checksum: sha1:7cc56cc1318218c36ff99b0d1d27155b1cb32ecf
@@ -5695,6 +5751,14 @@ trackedFiles:
     id: 4f5a56a00f20
     last_write_checksum: sha1:eafb592ea63c587faa3b0dca4fa4312556ff0cd0
     pristine_git_object: ac8882dd55ca47666c619d8236086df65d544116
+  docs/Models/Components/ItemsUseOriginalTitle.md:
+    id: f1184433917f
+    last_write_checksum: sha1:cc1bec7ba837e28c2494c5b41ae45167ddeedbaf
+    pristine_git_object: 0385327566cdeb4f5a750e64f9e33f51ca624bfc
+  docs/Models/Components/ItemsUseOriginalTitle2.md:
+    id: e63712966ed2
+    last_write_checksum: sha1:e8efd3595595686d8e75122feb3400367b3b35bc
+    pristine_git_object: d8f97a2cc36d3c01bed49f293added33011a582e
   docs/Models/Components/JWKRegistrationRequest.md:
     id: ae48726c7626
     last_write_checksum: sha1:7dbfb77ffadf8a2c113c0e71e6a2e93e8685e235
@@ -5833,8 +5897,8 @@ trackedFiles:
     pristine_git_object: 06936f660491de141b84da065642ceabff8cdf8b
   docs/Models/Components/MediaContainerWithDecisionMetadata.md:
     id: d5efc2000416
-    last_write_checksum: sha1:204422ecb395e01171e7decd4c52602feb76904a
-    pristine_git_object: 2b6a1db8055bf0ff10c31cca38ead183527a859f
+    last_write_checksum: sha1:92352802f0340fcc86e0aaa20c783e8f9a6d977c
+    pristine_git_object: 095623af2c1aae162b3d9fc30f840af0aeab1048
   docs/Models/Components/MediaContainerWithDecisionOptimizedForStreaming.md:
     id: ca1784f0ac24
     last_write_checksum: sha1:6302098e53030a9545245a993830ed2a04801de7
@@ -5895,6 +5959,14 @@ trackedFiles:
     id: 3d9ada00f63b
     last_write_checksum: sha1:ac268cf561f5ea586a07ebdb71cb54f02e9a7100
     pristine_git_object: dc6cdfff6d1bc45369010a0d65d368d8393b5553
+  docs/Models/Components/MediaContainerWithDecisionUseOriginalTitle.md:
+    id: d8a00843ae6f
+    last_write_checksum: sha1:c821b3c4d50e217e76a3793471a5923b85c006e9
+    pristine_git_object: 05c54c61e9df923b14d8d6dc92544fb61a3b2db0
+  docs/Models/Components/MediaContainerWithDecisionUseOriginalTitle2.md:
+    id: 72a991f843ba
+    last_write_checksum: sha1:53c62031232b681f5148c0e26170fcc495cc89a8
+    pristine_git_object: d7dc94960e3e93fb6c027da5bc5e1c76731cec7c
   docs/Models/Components/MediaContainerWithDevice.md:
     id: 1340ab4d44a6
     last_write_checksum: sha1:c70d62e1023b639dbfc5703bf888937761d10d52
@@ -5979,6 +6051,14 @@ trackedFiles:
     id: 53dc41ecab1a
     last_write_checksum: sha1:a1bc7ea3b7df19a15b59daec70ffce77f73a4847
     pristine_git_object: c710442799651bba707451945d6dfdb341cbeb7b
+  docs/Models/Components/MediaContainerWithNestedMetadataUseOriginalTitle.md:
+    id: 5f291cc94b5b
+    last_write_checksum: sha1:90558ab45a524081766b23807e616d651a164ed8
+    pristine_git_object: 40dadbfeea978ae67642cc44bc804ee3e3ddb946
+  docs/Models/Components/MediaContainerWithNestedMetadataUseOriginalTitle2.md:
+    id: 927c2074eb67
+    last_write_checksum: sha1:7f260c3d5c639edd7295c252174d3d6c6337f96b
+    pristine_git_object: 33f07d740846f5a9d6678d5a08f8d93b18fb437b
   docs/Models/Components/MediaContainerWithPlayQueue.md:
     id: f8ba08d0f6b3
     last_write_checksum: sha1:822ab2b12a98e4e298e8acdc109afddbc134578c
@@ -5997,8 +6077,8 @@ trackedFiles:
     pristine_git_object: ef813bd59c63f800c352764b402e86da19ecb642
   docs/Models/Components/MediaContainerWithPlaylistMetadataMetadata.md:
     id: 676065377d7d
-    last_write_checksum: sha1:9d7374cca38c45307a6786d79208b68b81b4ad13
-    pristine_git_object: c36d8ce2deaf4650f1098b27f314793e6e8bbbdd
+    last_write_checksum: sha1:1909d0330cfceccff657a0b4c0112328bb3261fd
+    pristine_git_object: 49916679e3a7ccf58cf23980c55e3ac1dc5c1a45
   docs/Models/Components/MediaContainerWithPlaylistMetadataSkipChildren.md:
     id: 7847fe91cb32
     last_write_checksum: sha1:67274a7a83875ba25399d485fb668bc3a64cff09
@@ -6015,6 +6095,14 @@ trackedFiles:
     id: 5d3c39c704d7
     last_write_checksum: sha1:cb4d992ac64c50af80d8ae2312144f1381bc181b
     pristine_git_object: 58a448b6dcaf8a8a52890d5270215c55ce4954fe
+  docs/Models/Components/MediaContainerWithPlaylistMetadataUseOriginalTitle.md:
+    id: df74546da178
+    last_write_checksum: sha1:9cc4b10ebc8899269be0afed32243d2aea9e149f
+    pristine_git_object: d1206546bf7f36a8ddb0e52726b9ea930d60baaa
+  docs/Models/Components/MediaContainerWithPlaylistMetadataUseOriginalTitle2.md:
+    id: eb76733da286
+    last_write_checksum: sha1:fe81316159b3dd45fafa5adcb670db66e3bfd0b8
+    pristine_git_object: 5787116d35da78d28eb5ac84390b1cff67cedb33
   docs/Models/Components/MediaContainerWithSettings.md:
     id: bb7bb6522927
     last_write_checksum: sha1:40c82f3592b4de7ff200e243ae01090f1bfd34e8
@@ -6089,12 +6177,12 @@ trackedFiles:
     pristine_git_object: 646e95cecc538392165187434fc6c94cdc1a24f5
   docs/Models/Components/Metadata.md:
     id: 5b37a8eb1a69
-    last_write_checksum: sha1:c55ef33788779c6e24f43b8e48940437211c1485
-    pristine_git_object: cfa17d3ceab6b4106aaf526d7e0898c4b3842285
+    last_write_checksum: sha1:a89162109cc1d5fb02a87b8ccaa4858b082bfefa
+    pristine_git_object: 201e14e5deb7a96a8c3c3700ea3b81d553144bad
   docs/Models/Components/MetadataItem.md:
     id: 9c566ae4c1c7
-    last_write_checksum: sha1:62c61b6a6edea79b31c96c8e03d6022486bbc168
-    pristine_git_object: 3be2471d4f35c03d167842ae96cac8df71e6e667
+    last_write_checksum: sha1:30cb79fd2a5bdcdc889cf763cc214b9e71169c01
+    pristine_git_object: 6b3da0eda169f12bccd9708457014ec171ed49b3
   docs/Models/Components/NotificationContainer.md:
     id: 632137ad7555
     last_write_checksum: sha1:2abe90645213326bbe029fffd4733429e7dbeab4
@@ -6383,6 +6471,14 @@ trackedFiles:
     id: 235e813e17d5
     last_write_checksum: sha1:f401c177c8550dfa2dc1340e6321603fda22bf9f
     pristine_git_object: 08b8c03b2fd0cefd07d9aa682d3df24f90ca3590
+  docs/Models/Components/UseOriginalTitle.md:
+    id: 6db5c65fb1f9
+    last_write_checksum: sha1:2ccd70ccdb5af2c0ada7cd63c281211c73cae785
+    pristine_git_object: 6adfd5541504066bfada7199acf9167ffc1d094b
+  docs/Models/Components/UseOriginalTitle2.md:
+    id: 3857f53c81f5
+    last_write_checksum: sha1:4ed32af9a3eb5869c2e3b7979982cbcb5aeaf75b
+    pristine_git_object: d0370f098948efe0cfcee48183a62868de2711cd
   docs/Models/Components/User.md:
     id: d91a5ce53244
     last_write_checksum: sha1:eacf252e338ee7915e6dabfaeb2b0cc744880d2a
@@ -8245,8 +8341,8 @@ trackedFiles:
     pristine_git_object: 469745167e3aff90e3ef41986221b743cde96446
   docs/Models/Requests/GetPlaylistGeneratorItemsMetadata.md:
     id: e8f2d14481b7
-    last_write_checksum: sha1:5c4d294bb3468b677c58ad78b58dc7531a4d7a54
-    pristine_git_object: 4c21a21c4b8e9cc9faba25fbecf1a33677eedaac
+    last_write_checksum: sha1:ce94611a11bba75db2b033b3673421ab0a472f0f
+    pristine_git_object: 46a4106343fb4bcdb2f28507e4831bbde187fe04
   docs/Models/Requests/GetPlaylistGeneratorItemsRequest.md:
     id: 5dfc4ba9b389
     last_write_checksum: sha1:c22bd3b183c8a5d13efcdff4f3d8e4f7ffdfd56c
@@ -8275,6 +8371,14 @@ trackedFiles:
     id: 6ae25fc39db6
     last_write_checksum: sha1:d5e296d55a80732a8b3d763751507bd019a31092
     pristine_git_object: 05583d0c9af618726f3c1fb851b264049130720f
+  docs/Models/Requests/GetPlaylistGeneratorItemsUseOriginalTitle.md:
+    id: 2f417af30b7f
+    last_write_checksum: sha1:208eabb2f5f9ccc6a014de4b92d289fa5782c5d2
+    pristine_git_object: 7eaf8673aab963e75d11825d88526024feec59c8
+  docs/Models/Requests/GetPlaylistGeneratorItemsUseOriginalTitle2.md:
+    id: 7bd4f0324e1a
+    last_write_checksum: sha1:6bf6bdc1b780d7e033f33bc4a4d8f0ca74cc51d5
+    pristine_git_object: 73b867c8e2f88d00000a1ee00d7b4ce30650f889
   docs/Models/Requests/GetPlaylistGeneratorLocation.md:
     id: 50f4367ced31
     last_write_checksum: sha1:0277fe170bd053b7657e4a6680feaad8b863b419
@@ -9265,8 +9369,8 @@ trackedFiles:
     pristine_git_object: c8c6b5e3d846c557b11f75dbdb717a2855536316
   docs/Models/Requests/Metadata.md:
     id: cda98ff1edd7
-    last_write_checksum: sha1:b8108ff7f682bc91faf8d9259004a654970b7b8c
-    pristine_git_object: 3faa09ba9d5b943fd87a1f316405b40bd069746f
+    last_write_checksum: sha1:5e5e68ca05a7b75ac39763ac40cde30f6d2f77d9
+    pristine_git_object: c90600660ddbeebc7ad0bba38b3698d4c5191802
   docs/Models/Requests/ModifyDeviceMediaContainer.md:
     id: 1fc1d64797d5
     last_write_checksum: sha1:9984ab21ecd19752892d6534dbf261541fe94675
@@ -10403,6 +10507,14 @@ trackedFiles:
     id: 71a4226d0c26
     last_write_checksum: sha1:a518254e81aeed12ecdde3a25b02614233d4c1f2
     pristine_git_object: f5ed28113dd2734d77c11a032c99cc48966fc05d
+  docs/Models/Requests/UseOriginalTitle.md:
+    id: 9754158f3534
+    last_write_checksum: sha1:2ccd70ccdb5af2c0ada7cd63c281211c73cae785
+    pristine_git_object: 6adfd5541504066bfada7199acf9167ffc1d094b
+  docs/Models/Requests/UseOriginalTitle2.md:
+    id: 19433595eb1c
+    last_write_checksum: sha1:146b96c52c4f161b21ed55ca6af57884e80636aa
+    pristine_git_object: 77f01dbb6c267d0453ab91791cb78588966be4c6
   docs/Models/Requests/User.md:
     id: 8378b019a364
     last_write_checksum: sha1:b123626c0679ea34b00ebaf343803cfa6889439e
@@ -20049,7 +20161,112 @@ examples:
           application/json: {"errors": [{"code": 1, "message": "string value", "status": 1}]}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Csharp SDK Changes:\n* `PlexApi.Playback.GetProgress()`:  `response.mediaContainer.Video[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Provider.SearchDiscover()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Provider.GetWatchlist()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Users.GetHome()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.DownloadQueue.GetItemDecision()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetAllHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetContinueWatching()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetContinueWatchingItems()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetHomeRecentlyAdded()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetPromotedHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetMetadataHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetPostplayHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetRelatedHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Hubs.GetSectionHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Search.SearchHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Search.VoiceSearchHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryItems()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.IngestTransientItem()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryMatches()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRecentlyAddedGlobal()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibrarySectionsFallback()`:  `response.mediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSections()`:  `response.mediaContainer.Directory[].Location[].Path` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.AddSection()`:  `response.mediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataChildren()`: \n  *  `request` **Changed**\n  *  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ComputeSonicPath()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataGrandchildren()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataGrandparent()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetNearestMetadata()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataOnDeck()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataParent()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetMetadataReviews()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetAllItemLeaves()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetExtras()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListMatches()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRelatedItems()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListSimilar()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetItemTree()`:  `response.mediaContainer.MetadataItem[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.ListPersonMedia()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibraryDetails()`:  `response.mediaContainer.Directory[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionArtists()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.Autocomplete()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByContentRating()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByDecade()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByFolder()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByResolution()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetByYear()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionClips()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetCollections()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetCommon()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionEpisodes()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetLibrarySectionHubs()`:  `response.mediaContainer.Hub[].Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionMovies()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetNewestForSection()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetOnDeckForSection()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionPhotos()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionPlaylists()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetRecentlyAddedForSection()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.SearchSection()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionShows()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetUnwatchedForSection()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.GetDvrChannels()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.GetDvrGuide()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.DvRs.TuneChannel()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Epg.GetEpgGuide()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Epg.SearchEpg()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetDvrRecordings()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetSessions()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetDvrRecordingsByDvr()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LiveTv.GetLiveTvSession()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetAllSubscriptions()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.CreateSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetScheduledRecordings()`:  `response.mediaContainer.MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetTemplate()`:  `response.mediaContainer.SubscriptionTemplate[].MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.GetSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.EditSubscriptionPreferences()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Subscriptions.ReorderSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.Transcoder.GetTranscodeSessions()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Transcoder.MakeDecision()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.ListPlaylists()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.GetPlaylist()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Playlist.GetPlaylistItems()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.CreatePlaylist()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.ClearPlaylistItems()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.AddPlaylistItems()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.DeletePlaylistItem()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.GetPlaylistGeneratorItems()`:  `response.mediaContainer.Metadata` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryPlaylists.MovePlaylistItem()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.AddToPlayQueue()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.ClearPlayQueue()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.ResetPlayQueue()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.Shuffle()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.Unshuffle()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.DeletePlayQueueItem()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.PlayQueue.MovePlayQueueItem()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Status.ListSessions()`:  `response.mediaContainer.Metadata[]` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetCollectionItems()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetMetadataItem()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetAlbums()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.ListContent()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetAllLeaves()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetSonicPath()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Content.GetSonicallySimilar()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.AddCollectionItems()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.UpdateCollectionItem()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.LibraryCollections.MoveCollectionItem()`:  `response.mediaContainer` **Changed** (Breaking ⚠️)\n* `PlexApi.Library.GetSectionFolder()`: **Added**\n"
+releaseNotes: |
+  ## Csharp SDK Changes:
+  * `PlexApi.Playback.GetProgress()`:  `response.mediaContainer.Video[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Provider.SearchDiscover()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Provider.GetWatchlist()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Users.GetHome()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DownloadQueue.GetItemDecision()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetAllHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetContinueWatching()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetContinueWatchingItems()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetHomeRecentlyAdded()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetPromotedHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetMetadataHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetPostplayHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetRelatedHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Hubs.GetSectionHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Search.SearchHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Search.VoiceSearchHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryItems()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.IngestTransientItem()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryMatches()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRecentlyAddedGlobal()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.AddSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataChildren()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ComputeSonicPath()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataGrandchildren()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataGrandparent()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetNearestMetadata()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataOnDeck()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataParent()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetMetadataReviews()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetAllItemLeaves()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetExtras()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListMatches()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRelatedItems()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListSimilar()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetItemTree()`:  `response.mediaContainer.MetadataItem[]` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.ListPersonMedia()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibraryDetails()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionArtists()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.Autocomplete()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByContentRating()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByDecade()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByFolder()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByResolution()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetByYear()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionClips()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetCollections()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetCommon()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionEpisodes()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionFolder()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetLibrarySectionHubs()`:  `response.mediaContainer.Hub[].Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionMovies()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetNewestForSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetOnDeckForSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionPhotos()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionPlaylists()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetRecentlyAddedForSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.SearchSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetSectionShows()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Library.GetUnwatchedForSection()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.GetDvrChannels()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.GetDvrGuide()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.DvRs.TuneChannel()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Epg.GetEpgGuide()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Epg.SearchEpg()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetDvrRecordings()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetSessions()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetDvrRecordingsByDvr()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LiveTv.GetLiveTvSession()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetAllSubscriptions()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.CreateSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetScheduledRecordings()`:  `response.mediaContainer.MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetTemplate()`:  `response.mediaContainer.SubscriptionTemplate[].MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.GetSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.EditSubscriptionPreferences()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Subscriptions.ReorderSubscription()`:  `response.mediaContainer.MediaSubscription[].MediaGrabOperation[].Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Transcoder.GetTranscodeSessions()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Transcoder.MakeDecision()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.ListPlaylists()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.GetPlaylist()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Playlist.GetPlaylistItems()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.CreatePlaylist()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.ClearPlaylistItems()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.AddPlaylistItems()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.DeletePlaylistItem()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.GetPlaylistGeneratorItems()`:  `response.mediaContainer.Metadata.UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryPlaylists.MovePlaylistItem()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.AddToPlayQueue()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.ClearPlayQueue()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.ResetPlayQueue()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.Shuffle()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.Unshuffle()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.DeletePlayQueueItem()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.PlayQueue.MovePlayQueueItem()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Status.ListSessions()`:  `response.mediaContainer.Metadata[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetCollectionItems()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetMetadataItem()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetAlbums()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.ListContent()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetAllLeaves()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetSonicPath()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.Content.GetSonicallySimilar()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.AddCollectionItems()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.UpdateCollectionItem()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
+  * `PlexApi.LibraryCollections.MoveCollectionItem()`:  `response.mediaContainer.Directory[].UseOriginalTitle` **Changed** (Breaking ⚠️)
 generatedFiles:
   - .gitattributes
   - LukeHagar.PlexAPI.SDK.sln

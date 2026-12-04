@@ -15,6 +15,7 @@ generation:
     sharedErrorComponentsApr2025: false
     sharedNestedComponentsJan2026: false
     nameOverrideFeb2026: false
+    openSingleValueEnumsOct2026: false
   auth:
     oAuth2ClientCredentialsEnabled: true
     oAuth2PasswordEnabled: false
@@ -29,10 +30,11 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 csharp:
-  version: 0.22.3
+  version: 0.22.4
   additionalDependencies: []
   author: LukeHagar
   baseErrorName: PlexAPIError
+  bodyVariantOverloads: false
   clientServerStatusCodesAsErrors: true
   defaultErrorName: SDKException
   disableNamespacePascalCasingApr2024: true
@@ -40,6 +42,8 @@ csharp:
   enableCancellationToken: false
   enableFormatting: false
   enableSourceLink: true
+  fixFlags:
+    spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: ""
   forwardCompatibleEnumsByDefault: false
@@ -59,14 +63,17 @@ csharp:
   maxMethodParams: 4
   methodArguments: infer-optional-args
   multipartArrayFormat: legacy
+  optionalNullableScope: all
   outputModelSuffix: output
   packageName: LukeHagar.PlexAPI.SDK
   packageTags: Plex Media Server SDK
+  partialTypes: false
   presenceAwareJsonSerialization: false
   respectTitlesForPrimitiveUnionMembers: false
   responseFormat: envelope
   schemaValidation: strict
   sourceDirectory: ""
   targetFramework: dotnetVersion
+  unionImplicitConversions: false
   unionStrategy: left-to-right
   useNodatime: true

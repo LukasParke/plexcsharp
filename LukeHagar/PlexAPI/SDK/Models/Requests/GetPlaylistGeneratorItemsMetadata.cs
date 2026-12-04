@@ -465,10 +465,10 @@ namespace LukeHagar.PlexAPI.SDK.Models.Requests
         public long? UpdatedAt { get; set; }
 
         /// <summary>
-        /// Whether to display the original title.
+        /// Whether to display the original title. Plex may return a boolean or the string '0' (false) or '1' (true).
         /// </summary>
-        [JsonProperty("useOriginalTitle")]
-        public bool? UseOriginalTitle { get; set; }
+        [JsonProperty("useOriginalTitle", NullValueHandling = NullValueHandling.Include)]
+        public GetPlaylistGeneratorItemsUseOriginalTitle? UseOriginalTitle { get; set; }
 
         /// <summary>
         /// When the user has rated an item, this contains the user rating.
